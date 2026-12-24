@@ -25,6 +25,9 @@
     "./locale/*.json": "./locale/*.json"
   },
   "files": [
+    "LICENSE",
+    "LICENSE-LyPL.md",
+    "NOTICE-LyPL.md",
     "lib",
     "python",
     "skins",
@@ -82,7 +85,7 @@
   "optionalDependencies": {
     "@huggingface/transformers": "^3.7.6"
   },
-  "license": "BSD-3-Clause",
+  "license": "SEE LICENSE IN NOTICE-LyPL.md",
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-angular": "^21.2.4",
