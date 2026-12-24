@@ -70,4 +70,4 @@ Use vp for package management. Commit messages follow the Angular convention and
 
 The memory engine comes from [Aik358/dsh-auto-memory](https://github.com/Aik358/dsh-auto-memory). This repository is a fork that adds the personalisation layer on top. Thanks to the upstream author and contributors.
 
-License: BSD-3-Clause, see [LICENSE](LICENSE).
+Original, copyrightable additions and changes owned by LeonhardtHUST are licensed under [LyPL-NA v1](LICENSE-LyPL.md); see [NOTICE-LyPL.md](NOTICE-LyPL.md) for the exact scope. Upstream and other contributors' material remains under the [original licence](LICENSE) and any applicable separate licences. Earlier valid grants remain effective.
